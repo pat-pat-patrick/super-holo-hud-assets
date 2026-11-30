@@ -1,6 +1,6 @@
 # Super Holo HUD Assets
 
-The models, materials, textures and sounds of Super Holo HUD, a holographic HUD mod for Helldivers 2. Among them are the icons drawn from the game's own artwork: stratagems, ammo modes, boosters, samples and Super Credits, and the fallen teammate's skull. Because that artwork belongs to the game's rights holders, the package is published separately and free of charge.
+The models, materials, textures and sounds of Super Holo HUD, a holographic HUD mod for Helldivers 2. Among them are the icons drawn from the game's own artwork: stratagems, ammo modes, boosters, samples and Super Credits, and the fallen teammate's skull; and the minimap's icons copied from the game's own HUD: objectives, enemy structures, nests and outposts, and the map marker pin. Because that artwork belongs to the game's rights holders, the package is published separately and free of charge.
 
 On its own, the package changes nothing in the game. It is required by Super Holo HUD.
 
@@ -17,7 +17,8 @@ The package is attached to each [release](https://github.com/pat-pat-patrick/sup
 | Super Holo HUD | Super Holo HUD Assets |
 |---|---|
 | 1.250.0 – 1.256.2 | 2.1.0 – 2.1.2 |
-| 1.257.0 – 1.259.4 | 2.2.0 |
+| 1.257.0 – 1.265.0 | 2.2.0 |
+| 1.266.0 – 1.267.0 | 2.3.1 |
 
 ## Credits
 
@@ -33,7 +34,7 @@ Helldivers 2 and its artwork belong to Arrowhead Game Studios and Sony Interacti
 
 ## 中文
 
-Super Holo HUD（《绝地潜兵 2》全息界面 MOD）的模型、材质、贴图和音效，其中包括照游戏官方图形绘制的图标：战备、弹药模式、队友强化、样本与超级信用点，以及阵亡队友的骷髅。由于这些美术的版权属于游戏的权利方，本素材包单独发布，免费提供。
+Super Holo HUD（《绝地潜兵 2》全息界面 MOD）的模型、材质、贴图和音效，其中包括照游戏官方图形绘制的图标：战备、弹药模式、队友强化、样本与超级信用点，以及阵亡队友的骷髅；还有从游戏原生界面拷贝的小地图图标：任务目标、敌方设施、巢穴与据点，以及地图标记。由于这些美术的版权属于游戏的权利方，本素材包单独发布，免费提供。
 
 单独安装不会改变游戏中的任何内容。Super Holo HUD 需要此素材包。
 
@@ -50,7 +51,8 @@ Super Holo HUD（《绝地潜兵 2》全息界面 MOD）的模型、材质、贴
 | Super Holo HUD | Super Holo HUD Assets |
 |---|---|
 | 1.250.0 – 1.256.2 | 2.1.0 – 2.1.2 |
-| 1.257.0 – 1.259.4 | 2.2.0 |
+| 1.257.0 – 1.265.0 | 2.2.0 |
+| 1.266.0 – 1.267.0 | 2.3.1 |
 
 ### 署名
 
